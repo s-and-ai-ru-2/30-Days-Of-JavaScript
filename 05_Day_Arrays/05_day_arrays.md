@@ -768,7 +768,17 @@ const webTechs = [
 1.Slice the first ten countries from the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js)
 1. Find the middle country(ies) in the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js)
 2. Divide the countries array into two equal arrays if it is even.  If countries array is not even , one more country for the first half.
-  
+
+### Added Activity: Applied Lab (R54-T023) — Immutable Array Update
+
+> Note: This is an added activity and not one of the original numbered exercises above.
+
+- **Lab files:** [README](./applied-labs/r54-t023/README.md) · [example.js](./applied-labs/r54-t023/example.js) · [example.test.mjs](./applied-labs/r54-t023/example.test.mjs)
+- **Inputs & Expected Result:**
+  - `replaceItemById(fixture, 2, { title: 'Write clean code', done: true }, { now })` -> returns a new array where only `id = 2` has a new updated object; items `1` and `3` preserve their original object references and the original array remains unchanged.
+  - `replaceItemById(fixture, 999, { done: true })` (absent ID) -> returns a new array with equivalent contents and unchanged item references.
+  - Running two isolated executions against `createFixtureItems()` with the injected `now` clock produces identical output.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 4](../04_Day_Conditionals/04_day_Conditionals.md) | [Day 6 >>](../06_Day_Loops/06_day_loops.md)

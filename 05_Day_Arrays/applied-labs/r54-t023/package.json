@@ -1,0 +1,9 @@
+{
+  "name": "r54-t023",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test example.test.mjs"
+  }
+}
