@@ -703,6 +703,20 @@ It Will be covered in other section.
 
 1. Write a function called reverseCountries, it takes countries array and first it copy the array and returns the reverse of the original array
 
+### Added Activity: Applied Lab (R54-T022) — Function Defaults & Boundary Validation
+
+> Note: This is an added activity and not one of the original numbered exercises above.
+
+- **Lab files:** [README](./applied-labs/r54-t022/README.md) · [example.js](./applied-labs/r54-t022/example.js) · [example.test.mjs](./applied-labs/r54-t022/example.test.mjs)
+- **Boundary Condition:**
+  - `greet(name, language = 'en')` uses JavaScript's default parameter only when `language` is omitted (`undefined`).
+  - **Name boundary:** `name` must be a `string` with `name.trim().length > 0`. An empty string (`""`), whitespace-only string (`"   "`), `null`, `undefined`, or non-string is rejected with a `TypeError`.
+  - **Language boundary:** Passing an explicit blank string (`""`) or unsupported code is rejected with a `RangeError` rather than silently falling back to `'en'`.
+- **Inputs & Expected Result:**
+  - `greet('Ada', 'en')` -> `'Hello, Ada!'`
+  - `greet('Ada')` -> `'Hello, Ada!'` (uses default `'en'`)
+  - `greet('')` or `greet('   ')` -> throws `TypeError`
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 6](../06_Day_Loops/06_day_loops.md) | [Day 8 >>](../08_Day_Objects/08_day_objects.md)
