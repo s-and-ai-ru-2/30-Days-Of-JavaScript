@@ -1,0 +1,17 @@
+Node.js: v26.13.1
+Chromium: 159.0.8154.6
+PASS 1: Clean module import
+{"number":1234.5,"locale":"en-US","expected":"1,234.5","actual":"1,234.5","repeated":"1,234.5"}
+{"number":1234.5,"locale":"de-DE","expected":"1.234,5","actual":"1.234,5","repeated":"1.234,5"}
+{"number":1234567.5,"locale":"en-IN","expected":"12,34,567.5","actual":"12,34,567.5","repeated":"12,34,567.5"}
+PASS 2: Repeatable number formatting
+PASS 3: Browser interface
+{"inputSize":10,"inputPattern":[1234.5,2000,50],"expectedOutputPattern":["1,234.5","2,000","50"],"actualSample":["1,234.5","2,000","50"],"expectedOperations":10,"actualOperations":10,"expectedOutputSize":10,"actualOutputSize":10,"allOutputsCorrect":true}
+PASS 4: Scale experiment n=10
+{"inputSize":100,"inputPattern":[1234.5,2000,50],"expectedOutputPattern":["1,234.5","2,000","50"],"actualSample":["1,234.5","2,000","50"],"expectedOperations":100,"actualOperations":100,"expectedOutputSize":100,"actualOutputSize":100,"allOutputsCorrect":true}
+PASS 5: Scale experiment n=100
+{"inputSize":1000,"inputPattern":[1234.5,2000,50],"expectedOutputPattern":["1,234.5","2,000","50"],"actualSample":["1,234.5","2,000","50"],"expectedOperations":1000,"actualOperations":1000,"expectedOutputSize":1000,"actualOutputSize":1000,"allOutputsCorrect":true}
+PASS 6: Scale experiment n=1000
+PASS 7: No browser errors
+
+All 7 test groups passed.
