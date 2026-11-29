@@ -713,3 +713,24 @@ Frequency Distribution: [(20.0, 26), (16.0, 27), (12.0, 32), (8.0, 37), (8.0, 34
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 14](../14_Day_Error_handling/14_day_error_handling.md) | [Day 16>>](../16_Day_JSON/16_day_json.md)
+
+
+
+## Added Activity: Independent Counter Class
+
+This applied lab demonstrates constructors,
+instance properties, methods and independent
+object state using a reusable Counter class.
+
+Expected results:
+
+- Two newly created counters both contain zero.
+- Incrementing counter A twice produces two.
+- Counter B remains zero.
+- Resetting counter A returns its count to zero.
+
+A temporary one-line mutation demonstrates
+that a focused regression test detects
+incorrect increment behaviour.
+
+[Applied Lab R54-T028](./applied-labs/r54-t028/README.md)

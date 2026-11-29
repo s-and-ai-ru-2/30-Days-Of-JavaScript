@@ -1,0 +1,8 @@
+Initial A: 0
+Initial B: 0
+After incrementing A twice:
+Counter A: 2
+Counter B: 0
+After resetting A:
+Counter A: 0
+Counter B: 0

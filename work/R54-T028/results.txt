@@ -1,0 +1,23 @@
+{"label":"Initial count","expected":0,"actual":0}
+{"label":"First increment","expected":1,"actual":1}
+{"label":"Second increment","expected":2,"actual":2}
+{"label":"Counter A","expected":2,"actual":2}
+{"label":"Counter B","expected":0,"actual":0}
+{"label":"Reset count","expected":0,"actual":0}
+{"label":"Counter A after reset","expected":0,"actual":0}
+{"label":"Counter B after reset","expected":2,"actual":2}
+{"label":"Increment after reset","expected":1,"actual":1}
+✔ initial count is zero (0.46675ms)
+✔ increment is exact (0.067792ms)
+✔ counter instances are independent (0.355292ms)
+✔ reset returns count to zero (0.07575ms)
+✔ reset does not affect another instance (0.107958ms)
+✔ increment works after reset (0.053416ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 81.190958
