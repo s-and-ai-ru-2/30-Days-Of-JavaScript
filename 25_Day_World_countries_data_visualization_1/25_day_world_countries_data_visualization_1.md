@@ -37,3 +37,25 @@
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 24](../24_Day_Project_soloar_system/24_day_project_soloar_system.md) | [Day 26 >>](../26_Day_World_countries_data_visualization_2/26_day_world_countries_data_visualization_2.md)
+
+
+
+## Added Activity: Country Filtering and Recovery
+
+This applied lab demonstrates case-insensitive
+country filtering using a small local dataset.
+
+The fixture contains India, Iceland and Japan.
+
+Example inputs and expected results:
+
+- Empty query: All three countries.
+- ia: India, with a matching count of one.
+- INDIA: India, demonstrating case-insensitive search.
+- xyz: No matching countries.
+- ia after xyz: India, demonstrating successful recovery.
+
+The application recovers from an empty result
+without restarting or reloading the webpage.
+
+[Applied Lab R54-T027](./applied-labs/r54-t027/README.md)

@@ -1,0 +1,20 @@
+Node.js: v26.13.1
+Chromium: 159.0.8154.6
+PASS 1: Initial empty query
+{"query":"","expected":["India","Iceland","Japan"],"actual":["India","Iceland","Japan"],"expectedCount":3,"actualCount":3}
+PASS 2: Partial name search
+{"query":"ia","expected":["India"],"actual":["India"],"expectedCount":1,"actualCount":1}
+PASS 3: Case-insensitive search
+{"query":"INDIA","expected":["India"],"actual":["India"],"expectedCount":1,"actualCount":1}
+PASS 4: Japan search
+{"query":"jap","expected":["Japan"],"actual":["Japan"],"expectedCount":1,"actualCount":1}
+PASS 5: Empty result state
+{"query":"xyz","expected":[],"actual":[],"expectedCount":0,"actualCount":0}
+PASS 6: Recovery after empty result
+{"query":"ia","expected":["India"],"actual":["India"],"expectedCount":1,"actualCount":1}
+PASS 7: Clear search restores all countries
+{"query":"","expected":["India","Iceland","Japan"],"actual":["India","Iceland","Japan"],"expectedCount":3,"actualCount":3}
+PASS 8: Recovery without page restart
+PASS 9: No browser errors
+
+All 9 test groups passed.
