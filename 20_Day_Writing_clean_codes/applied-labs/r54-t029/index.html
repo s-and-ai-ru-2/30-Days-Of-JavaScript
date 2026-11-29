@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Number Formatter Scale Experiment</title>
+
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+    <h1>Number Formatter</h1>
+
+    <h2>Input-Scale Experiment</h2>
+
+    <label for="number">Enter number:</label>
+
+    <input
+        type="number"
+        id="number"
+        value="1234.5"
+        step="any"
+    >
+
+    <br><br>
+
+    <label for="locale">Select locale:</label>
+
+    <select id="locale">
+        <option value="en-US">United States</option>
+        <option value="en-IN">India</option>
+        <option value="de-DE">Germany</option>
+    </select>
+
+    <br><br>
+
+    <label for="size">Input size:</label>
+
+    <select id="size">
+        <option value="10">10</option>
+        <option value="100">100</option>
+        <option value="1000">1000</option>
+    </select>
+
+    <br><br>
+
+    <button id="run">Run Experiment</button>
+
+    <h2>Experiment Results</h2>
+
+    <p>
+        Formatted value:
+        <output id="result"></output>
+    </p>
+
+    <p>
+        Formatting operations:
+        <span id="operations">0</span>
+    </p>
+
+    <p>
+        Output size:
+        <span id="output-size">0</span>
+    </p>
+
+    <p id="message" role="status"></p>
+
+    <script type="module">
+
+        import {
+            formatNumber,
+            formatBatch
+        } from "./example.js";
+
+        const numberInput =
+            document.getElementById("number");
+
+        const localeInput =
+            document.getElementById("locale");
+
+        const sizeInput =
+            document.getElementById("size");
+
+        const runButton =
+            document.getElementById("run");
+
+        const result =
+            document.getElementById("result");
+
+        const operations =
+            document.getElementById("operations");
+
+        const outputSize =
+            document.getElementById("output-size");
+
+        const message =
+            document.getElementById("message");
+
+        function runExperiment() {
+            const number = numberInput.valueAsNumber;
+            const locale = localeInput.value;
+            const size = Number(sizeInput.value);
+
+            if (!Number.isFinite(number)) {
+                result.textContent = "";
+                operations.textContent = "0";
+                outputSize.textContent = "0";
+                message.textContent =
+                    "Enter a valid number";
+
+                return;
+            }
+
+            const numbers = Array(size).fill(number);
+
+            const experiment =
+                formatBatch(numbers, locale);
+
+            const expected =
+                formatNumber(number, locale);
+
+            const correct = experiment.results.every(
+                value => value === expected
+            );
+
+            result.textContent =
+                experiment.results[0];
+
+            operations.textContent =
+                experiment.operations;
+
+            outputSize.textContent =
+                experiment.results.length;
+
+            message.textContent = correct
+                ? "All formatted values are correct"
+                : "Formatting error detected";
+        }
+
+        runButton.addEventListener(
+            "click",
+            runExperiment
+        );
+
+        runExperiment();
+
+    </script>
+
+</body>
+
+</html>

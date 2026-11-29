@@ -358,3 +358,24 @@ Whatever style guide you follow be consistent. Follow some programming paradigms
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 19](../19_Day_Closuers/19_day_closures.md) | [Day 21 >>](../21_Day_DOM/21_day_dom.md)
+
+
+
+## Added Activity: Number Formatter Input-Scale Experiment
+
+This applied lab demonstrates reusable module
+packaging and operation-count-based experiments.
+
+Formatting 1234.5 using the en-US locale produces
+1,234.5 consistently.
+
+The experiment evaluates three input sizes:
+
+- 10 values: 10 formatting operations.
+- 100 values: 100 formatting operations.
+- 1000 values: 1000 formatting operations.
+
+Automated checks verify every formatted output
+and compare actual and expected operation counts.
+
+[Applied Lab R54-T029](./applied-labs/r54-t029/README.md)

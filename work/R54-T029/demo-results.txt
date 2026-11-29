@@ -1,0 +1,9 @@
+Single number formatting:
+1,234.5
+1.234,5
+12,34,567.5
+
+Input-scale experiment:
+{ inputSize: 10, operations: 10, correct: true }
+{ inputSize: 100, operations: 100, correct: true }
+{ inputSize: 1000, operations: 1000, correct: true }
