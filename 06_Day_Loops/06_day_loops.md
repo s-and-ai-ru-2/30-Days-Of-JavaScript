@@ -482,3 +482,22 @@ for(let i = 0; i <= 5; i++){
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 5](../05_Day_Arrays/05_day_arrays.md) | [Day 7 >>](../07_Day_Functions/07_day_functions.md)
+
+
+
+## Added Activity: Consecutive Symbol Counting
+
+This applied lab demonstrates explicit loops
+by counting consecutive occurrences of symbols
+in a string.
+
+Example inputs and expected results:
+
+- aaabbc: a:3, b:2, c:1.
+- aabaa: a:2, b:1, a:2.
+- Empty string: Empty array.
+
+The implementation is verified against an
+independently defined expected-result table.
+
+[Applied Lab R54-T030](./applied-labs/r54-t030/README.md)

@@ -1,0 +1,24 @@
+{"input":"aaabbc","expected":[{"symbol":"a","count":3},{"symbol":"b","count":2},{"symbol":"c","count":1}],"actual":[{"symbol":"a","count":3},{"symbol":"b","count":2},{"symbol":"c","count":1}]}
+{"input":"","expected":[],"actual":[]}
+{"input":"aabaa","expected":[{"symbol":"a","count":2},{"symbol":"b","count":1},{"symbol":"a","count":2}],"actual":[{"symbol":"a","count":2},{"symbol":"b","count":1},{"symbol":"a","count":2}]}
+{"input":"aaaa","expected":[{"symbol":"a","count":4}],"actual":[{"symbol":"a","count":4}]}
+{"input":"abc","expected":[{"symbol":"a","count":1},{"symbol":"b","count":1},{"symbol":"c","count":1}],"actual":[{"symbol":"a","count":1},{"symbol":"b","count":1},{"symbol":"c","count":1}]}
+{"input":"a","expected":[{"symbol":"a","count":1}],"actual":[{"symbol":"a","count":1}]}
+{"input":"111223","expected":[{"symbol":"1","count":3},{"symbol":"2","count":2},{"symbol":"3","count":1}],"actual":[{"symbol":"1","count":3},{"symbol":"2","count":2},{"symbol":"3","count":1}]}
+{"input":"aaAA","expected":[{"symbol":"a","count":2},{"symbol":"A","count":2}],"actual":[{"symbol":"a","count":2},{"symbol":"A","count":2}]}
+✔ Multiple consecutive groups (1.465833ms)
+✔ Empty string (0.289708ms)
+✔ Separated repeated symbols (0.057583ms)
+✔ Identical symbols (0.04575ms)
+✔ Different symbols (0.048834ms)
+✔ Single symbol (0.0375ms)
+✔ Numeric characters (0.035417ms)
+✔ Case-sensitive symbols (0.032833ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 92.461834
