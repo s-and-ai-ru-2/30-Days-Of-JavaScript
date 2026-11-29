@@ -693,6 +693,16 @@ const users = [
 
 ```
 
+### Added Activity: Applied Lab (R54-T024) — Destructured Configuration
+
+> Note: This is an added activity and not one of the original numbered exercises above.
+
+- **Lab files:** [README](./applied-labs/r54-t024/README.md) · [example.js](./applied-labs/r54-t024/example.js) · [example.test.mjs](./applied-labs/r54-t024/example.test.mjs)
+- **Invariant:** For every merge `S_i = mergeConfig(S_{i-1}, overrides_i)`, any defined key in `overrides_i` (`!== undefined`, including `0` and `false`) takes precedence over `S_{i-1}`, omitted/`undefined` keys keep `S_{i-1}` values, and no input object is mutated.
+- **Inputs & Expected Result:**
+  - `mergeConfig({ limit: 10, enabled: true }, { limit: 0, enabled: false })` -> `{ limit: 0, enabled: false }`.
+  - Sequential overrides via `applyConfigSequence` preserve `0` and `false` across every step while keeping `defaults` unmutated.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 10](../10_Day_Sets_and_Maps/10_day_Sets_and_Maps.md) | [Day 12 >>](../12_Day_Regular_expressions/12_day_regular_expressions.md)
