@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>World Countries Search</title>
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+    <h1>World Countries Search</h1>
+
+    <label for="search">Search countries:</label>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Enter country name"
+    >
+
+    <button id="clear">Clear search</button>
+
+    <p>
+        Matching countries:
+        <span id="count">0</span>
+    </p>
+
+    <ul id="results"></ul>
+
+    <p id="message" role="status"></p>
+
+    <script type="module">
+        import { filterCountries } from "./example.js";
+
+        const searchInput =
+            document.getElementById("search");
+
+        const results =
+            document.getElementById("results");
+
+        const count =
+            document.getElementById("count");
+
+        const message =
+            document.getElementById("message");
+
+        const clearButton =
+            document.getElementById("clear");
+
+        function updateResults() {
+            const matches = filterCountries(
+                searchInput.value
+            );
+
+            results.replaceChildren();
+
+            count.textContent = matches.length;
+
+            if (matches.length === 0) {
+                message.textContent =
+                    "No countries found";
+            } else {
+                message.textContent = "";
+            }
+
+            for (const country of matches) {
+                const item =
+                    document.createElement("li");
+
+                item.textContent = country;
+
+                results.appendChild(item);
+            }
+        }
+
+        searchInput.addEventListener(
+            "input",
+            updateResults
+        );
+
+        clearButton.addEventListener("click", () => {
+            searchInput.value = "";
+            updateResults();
+        });
+
+        updateResults();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+    "name": "r54-t027",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "devDependencies": {
+        "@playwright/test": "1.65.1"
+    }
+}
