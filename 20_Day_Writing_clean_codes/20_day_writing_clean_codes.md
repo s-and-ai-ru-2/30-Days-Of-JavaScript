@@ -358,3 +358,24 @@ Whatever style guide you follow be consistent. Follow some programming paradigms
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 19](../19_Day_Closuers/19_day_closures.md) | [Day 21 >>](../21_Day_DOM/21_day_dom.md)
+
+
+
+## Added Activity: Locale-Based Number Formatter
+
+This applied lab demonstrates clean code through
+module packaging and responsibility extraction.
+
+The formatter accepts a number and an explicit locale.
+
+Example inputs and expected results:
+
+- 1234.5, en-US: 1,234.5
+- 1234.5, de-DE: 1.234,5
+- 1234567.5, en-IN: 12,34,567.5
+
+The refactored implementation preserves the original
+behaviour while separating formatter creation from
+number formatting.
+
+[Applied Lab R54-T026](./applied-labs/r54-t026/README.md)

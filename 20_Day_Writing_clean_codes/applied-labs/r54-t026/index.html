@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Number Formatter</title>
+    <link rel="icon" href="data:,">
+</head>
+<body>
+
+    <h1>Number Formatter</h1>
+
+    <label for="number">Enter number:</label>
+
+    <input
+        type="number"
+        id="number"
+        value="1234.5"
+        step="any"
+    >
+
+    <label for="locale">Select locale:</label>
+
+    <select id="locale">
+        <option value="en-US">United States</option>
+        <option value="en-IN">India</option>
+        <option value="de-DE">Germany</option>
+    </select>
+
+    <h2>Formatted result</h2>
+
+    <output id="result"></output>
+
+    <script type="module">
+        import { formatNumber } from "./example.js";
+
+        const numberInput = document.getElementById("number");
+        const localeInput = document.getElementById("locale");
+        const result = document.getElementById("result");
+
+        function updateResult() {
+            const number = numberInput.valueAsNumber;
+            const locale = localeInput.value;
+
+            result.textContent = Number.isFinite(number)
+                ? formatNumber(number, locale)
+                : "Enter a valid number";
+        }
+
+        numberInput.addEventListener("input", updateResult);
+        localeInput.addEventListener("change", updateResult);
+
+        updateResult();
+    </script>
+
+</body>
+</html>

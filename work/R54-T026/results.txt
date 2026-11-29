@@ -1,0 +1,15 @@
+Node.js: v26.13.1
+Chromium: 159.0.8154.6
+PASS 1: US formatting
+PASS 2: German formatting
+PASS 3: Indian formatting
+PASS 4: Invalid input
+PASS 5: Input recovery
+PASS 6: Clean import and public API
+{"number":1234.5,"locale":"en-US","expected":"1,234.5","original":"1,234.5","actual":"1,234.5","repeated":"1,234.5"}
+{"number":1234.5,"locale":"de-DE","expected":"1.234,5","original":"1.234,5","actual":"1.234,5","repeated":"1.234,5"}
+{"number":1234567.5,"locale":"en-IN","expected":"12,34,567.5","original":"12,34,567.5","actual":"12,34,567.5","repeated":"12,34,567.5"}
+PASS 7: Repeatability and refactoring
+PASS 8: No browser errors
+
+All 8 test groups passed.
