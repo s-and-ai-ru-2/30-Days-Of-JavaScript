@@ -228,6 +228,16 @@ localStorage.clear()
 
 1. Create an object called personAccount. It has firstname, lastname, incomes, expenses properties and it has totalIncome, totalExpense, accountInfo,addIncome, addExpense and accountBalance methods. Incomes is a set of incomes and its description and expenses is also a set of expenses and its description.
 
+### Added Activity: Applied Lab (R54-T025) — Versioned Local Storage
+
+> Note: This is an added activity and not one of the original numbered exercises above.
+
+- **Lab files:** [README](./applied-labs/r54-t025/README.md) · [example.js](./applied-labs/r54-t025/example.js) · [check.mjs](./applied-labs/r54-t025/check.mjs)
+- **Worked trace (input -> intermediate state -> output):**
+  - Valid entry `'{"version":1,"theme":"dark"}'` -> `JSON.parse` succeeds & `version === 1` -> reloads `{ version: 1, theme: 'dark' }`.
+  - Malformed JSON `'{corrupted-json'` -> `JSON.parse` throws & is caught -> falls back to `{ version: 1, theme: 'light' }`.
+  - Unknown version `'{"version":99,"theme":"dark"}'` -> `JSON.parse` succeeds & `version !== 1` -> falls back to `{ version: 1, theme: 'light' }`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 16](../16_Day_JSON/16_day_json.md) | [Day 18 >>](../18_Day_Promises/18_day_promises.md)
