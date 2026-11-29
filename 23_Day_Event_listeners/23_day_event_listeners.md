@@ -327,6 +327,17 @@ We can access all the key numbers of the keyboard using different event listener
 
 ![Keyboard key](./../images/projects/dom_min_project_keycode_day_3.2.gif)
 
+### Added Activity: Applied Lab (R54-T021) — Event Lifecycle
+
+> Note: This is an added activity and not one of the original numbered exercises above.
+
+- **Lab files:** [README](./applied-labs/r54-t021/README.md) · [example.js](./applied-labs/r54-t021/example.js) · [check.mjs](./applied-labs/r54-t021/check.mjs)
+- **Inputs & Expected Result:**
+  - Single button click -> counter increments by `1`.
+  - Keyboard activation (`Enter` or `Space` on focused button) -> counter increments by `1`.
+  - Remounting (`mount()` called again) -> previous listener is cleaned up first so one click still increments by `1`.
+  - Calling `cleanup()` -> removes the event listener so further clicks or key presses produce no updates.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 22](../22_Day_Manipulating_DOM_object/22_day_manipulating_DOM_object.md) | [Day 24 >>](../24_Day_Project_solar_system/24_day_project_solar_system.md)
