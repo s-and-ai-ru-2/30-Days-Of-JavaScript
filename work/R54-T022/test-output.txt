@@ -1,0 +1,13 @@
+✔ returns greeting when explicit name and language are provided (0.378292ms)
+✔ uses default language "en" when language is omitted or undefined (0.067625ms)
+✔ trims surrounding whitespace on valid names (0.07925ms)
+✔ rejects empty, whitespace-only, and non-string names (0.8895ms)
+✔ rejects empty or unsupported explicit language values instead of silently defaulting (0.066084ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 46.342291
