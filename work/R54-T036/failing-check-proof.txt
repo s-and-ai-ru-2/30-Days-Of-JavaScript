@@ -1,0 +1,23 @@
+Deliberately broken copy: sed 's/language = 'en')/language = 'es')/' on example.js
+--- diff
+17c17
+< function greetOriginal(name, language = 'en') {
+---
+> function greetOriginal(name, language = 'es') {
+39c39
+< function greet(name, language = 'en') {
+---
+> function greet(name, language = 'es') {
+---
+$ node --test <broken-copy>/example.test.mjs
+✖ omitted language uses the default "en" (1.289334ms)
+✔ blank names are rejected with a TypeError (0.338958ms)
+✖ refactor keeps the contract: greet() matches the original version (0.211208ms)
+ℹ pass 3
+ℹ fail 2
+✖ failing tests:
+✖ omitted language uses the default "en" (1.289334ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+✖ refactor keeps the contract: greet() matches the original version (0.211208ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+exit code: 1
