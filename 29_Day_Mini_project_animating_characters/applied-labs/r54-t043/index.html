@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>R54-T043 · Search and Numeric Sort Composition</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 520px; margin: 2rem auto; padding: 0 1rem; }
+    .controls { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+    input, select { padding: 0.4rem 0.6rem; font-size: 1rem; }
+    input { flex: 1; }
+    .note { color: #374151; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Animating Characters — Search &amp; Numeric Sort</h1>
+  <p class="note" id="invariant">
+    Invariant: rendered output always equals <code>sortByNumericOrder(filterByCaseInsensitiveName(dataset, query), direction)</code> without mutating the source dataset.
+  </p>
+  <div class="controls">
+    <label for="search" hidden>Search characters</label>
+    <input id="search" type="text" placeholder="Filter by name (case-insensitive)" />
+    <label for="sort-dir" hidden>Sort direction</label>
+    <select id="sort-dir">
+      <option value="asc">Numeric Ascending</option>
+      <option value="desc">Numeric Descending</option>
+    </select>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <ul id="list"></ul>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>
