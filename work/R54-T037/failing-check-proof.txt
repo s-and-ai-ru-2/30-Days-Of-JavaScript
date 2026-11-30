@@ -1,0 +1,21 @@
+Deliberately broken copy: sed 's/current.count++/current.count += 2/' on example.js
+--- diff
+19c19
+<       current.count++
+---
+>       current.count += 2
+---
+$ node --test <broken-copy>/example.test.mjs
+✖ "aaabbc" gives a×3, b×2, c×1 (1.909792ms)
+✖ published README example runs in a fresh process and prints the documented output (137.881625ms)
+✖ worked explanation table matches the real intermediate state (0.322417ms)
+ℹ pass 2
+ℹ fail 3
+✖ failing tests:
+✖ "aaabbc" gives a×3, b×2, c×1 (1.909792ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+✖ published README example runs in a fresh process and prints the documented output (137.881625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+✖ worked explanation table matches the real intermediate state (0.322417ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+exit code: 1

@@ -1,0 +1,15 @@
+$ node --test 06_Day_Loops/applied-labs/r54-t037/example.test.mjs
+✔ "aaabbc" gives a×3, b×2, c×1 (1.012583ms)
+✔ empty string gives [] (0.097791ms)
+✔ runs are only counted when consecutive (0.12ms)
+✔ published README example runs in a fresh process and prints the documented output (133.937292ms)
+✔ worked explanation table matches the real intermediate state (0.246583ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 295.152542
+exit code: 0

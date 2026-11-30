@@ -250,6 +250,17 @@ for(let i = 0; i <= 5; i++){
 
 🌕 You are so brave, you made it to this far. Now, you have gained the power to automate repetitive and tedious tasks. You have just completed day 6 challenges and you are 6 steps a head in to your way to greatness. Now do some exercises for your brain and for your muscle.
 
+## 🧪 Added activity: iteration summary (consecutive runs)
+
+> This is an added applied lab (R54-T037), not one of the original numbered exercises.
+
+[Applied lab R54-T037](./applied-labs/r54-t037/README.md) uses an explicit `for` loop to count consecutive runs of a symbol. It includes a step-by-step trace of the loop state.
+
+- Input `'aaabbc'` → expected `[{symbol:'a',count:3},{symbol:'b',count:2},{symbol:'c',count:1}]`
+- Input `''` → expected `[]`
+
+Check: `node --test 06_Day_Loops/applied-labs/r54-t037/example.test.mjs`
+
 ## 💻 Exercises:Day 6
 
 ### Exercises: Level 1
