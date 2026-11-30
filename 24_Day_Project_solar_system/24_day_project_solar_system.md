@@ -32,6 +32,12 @@
 
 ![Solar System](./../images/projects/dom_min_project_solar_system_day_4.1.gif)
 
+## Added Activity (Applied Lab)
+
+> **Note:** This is an added applied lab activity (not an original numbered exercise).
+
+- [R54-T041: Celsius to Fahrenheit Converter](./applied-labs/r54-t041/README.md) — A minimal unit-conversion form with accessible validation (`0` → `32 °F`, `100` → `212 °F`, `-40` → `-40 °F`; blank input triggers an accessible `role="alert"` error). Run automated check with `node 24_Day_Project_solar_system/applied-labs/r54-t041/check.mjs`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 23](../23_Day_Event_listeners/23_day_event_listeners.md) | [Day 25 >>](../25_Day_World_countries_data_visualization_1/25_day_world_countries_data_visualization_1.md)

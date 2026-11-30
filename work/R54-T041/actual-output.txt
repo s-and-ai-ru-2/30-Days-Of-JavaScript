@@ -1,0 +1,8 @@
+  ok  converts 0 °C to 32 °F
+  ok  converts 100 °C to 212 °F
+  ok  converts -40 °C to -40 °F
+  ok  blank input shows accessible error and hides output
+  ok  valid input after error clears error and restores output
+  ok  no console or page errors
+
+6/6 passed
