@@ -1,0 +1,6 @@
+  ok  initial render sorts numerically (2 before 10)
+  ok  case-insensitive query "ALPHA" preserves numeric order (2 before 10)
+  ok  invariant holds across sort toggle, query change, and reset
+  ok  no console or page errors
+
+4/4 passed

@@ -1,0 +1,4 @@
+node: v26.13.1
+playwright: 1.65.1
+chromium build: chromium-1255
+command: node 29_Day_Mini_project_animating_characters/applied-labs/r54-t043/check.mjs

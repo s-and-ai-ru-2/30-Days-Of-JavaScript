@@ -39,6 +39,12 @@
 
 ### Exercise: Level 3
 
+## Added Activity (Applied Lab)
+
+> **Note:** This is an added applied lab activity (not an original numbered exercise).
+
+- [R54-T043: Search and Numeric Sort Composition](./applied-labs/r54-t043/README.md) — Combines a case-insensitive search query (`"ALPHA"`) with numeric sorting (`2` before `10`) on a local dataset while preserving the invariant `output === sort(filter(dataset, query), direction)` across state transitions. Run automated check with `node 29_Day_Mini_project_animating_characters/applied-labs/r54-t043/check.mjs`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 28](../28_Day_Mini_project_leaderboard/28_day_mini_project_leaderboard.md) | [Day 30>>](../30_Day_Mini_project_final/30_day_mini_project_final.md)
