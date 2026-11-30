@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>R54-T045 · Promise State Transitions (Failure &amp; Recovery Lab)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 520px; margin: 2rem auto; padding: 0 1rem; }
+    .controls { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+    input { flex: 1; padding: 0.4rem 0.6rem; font-size: 1rem; }
+    button { padding: 0.45rem 0.9rem; font-size: 1rem; cursor: pointer; }
+    .error { color: #b91c1c; }
+    .status { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Promise State Transitions (Failure &amp; Recovery)</h1>
+  <form id="loader-form" novalidate class="controls">
+    <label for="resource" hidden>Resource key</label>
+    <input id="resource" name="resource" type="text" value="countries" placeholder="Enter resource key" />
+    <button id="load-btn" type="submit">Load</button>
+    <button id="retry-btn" type="button" hidden>Retry</button>
+  </form>
+  <p id="status" class="status" data-state="idle" aria-live="polite">State: idle</p>
+  <p id="error" class="error" role="alert" hidden></p>
+  <ul id="results"></ul>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+  ok  delayed success reaches ready with data
+  ok  rejection reaches error, then next valid input recovers without restart
+  ok  retry recovers after transient rejection without live network
+  ok  no console or page errors
+
+4/4 passed
