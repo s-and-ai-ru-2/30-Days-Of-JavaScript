@@ -268,6 +268,12 @@ const catsAPI = 'https://api.thecatapi.com/v1/breeds'
 2. Read the countries api and find out the 10 largest countries
 3. Read the countries api and count total number of languages in the world used as officials.
 
+## Added Activity (Applied Lab)
+
+> **Note:** This is an added applied lab activity (not an original numbered exercise).
+
+- [R54-T045: Promise State Transitions (Failure & Recovery Lab)](./applied-labs/r54-t045/README.md) — Demonstrates `idle` → `pending` → `ready` / `error` transitions with an injected async loader, showing an error state followed by recovery via both the next valid input and Retry without restarting the session. Run automated check with `node 18_Day_Promises/applied-labs/r54-t045/check.mjs`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 17](../17_Day_Web_storages/17_day_web_storages.md) | [Day 19>>](../19_Day_Closures/19_day_closures.md)
