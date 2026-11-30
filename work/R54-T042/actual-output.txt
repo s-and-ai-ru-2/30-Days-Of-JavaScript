@@ -1,0 +1,7 @@
+  ok  blank input boundary rejects immediately without pending state
+  ok  delayed success transitions pending -> ready with data
+  ok  empty array boundary transitions to ready with empty message
+  ok  rejection reaches error state and retry recovers without live network
+  ok  no console or page errors
+
+5/5 passed

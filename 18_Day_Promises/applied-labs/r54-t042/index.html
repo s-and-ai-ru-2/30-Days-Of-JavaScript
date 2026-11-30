@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>R54-T042 · Promise State Transitions (Boundary Lab)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 520px; margin: 2rem auto; padding: 0 1rem; }
+    .controls { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+    input { flex: 1; padding: 0.4rem 0.6rem; font-size: 1rem; }
+    button { padding: 0.45rem 0.9rem; font-size: 1rem; cursor: pointer; }
+    .error { color: #b91c1c; }
+    .status { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Promise State Transitions (Boundary Lab)</h1>
+  <form id="loader-form" novalidate class="controls">
+    <label for="query" hidden>Dataset key</label>
+    <input id="query" name="query" type="text" value="countries" placeholder="Enter key (e.g. countries, empty)" />
+    <button id="load-btn" type="submit">Load</button>
+    <button id="retry-btn" type="button" hidden>Retry</button>
+  </form>
+  <p id="status" class="status" data-state="idle" aria-live="polite">State: idle</p>
+  <p id="error" class="error" role="alert" hidden></p>
+  <p id="empty" hidden>No items returned for this query.</p>
+  <ul id="results"></ul>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>
