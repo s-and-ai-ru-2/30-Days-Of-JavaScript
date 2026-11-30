@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task board (applied lab R54-T039)</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 32rem; margin: 2rem auto; padding: 0 1rem; }
+      form, .filters { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+      input[type='text'] { flex: 1; padding: 0.4rem; }
+      ul { list-style: none; padding: 0; }
+      li { display: flex; align-items: center; gap: 0.5rem; padding: 0.3rem 0; }
+      li.done span { text-decoration: line-through; color: #666; }
+      .filters button[aria-pressed='true'] { font-weight: bold; }
+      #notice:empty { display: none; }
+      #notice { background: #fff4ce; padding: 0.5rem; margin-bottom: 1rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Task board</h1>
+    <p id="notice" role="status"></p>
+    <form id="add-form">
+      <input id="new-task" type="text" aria-label="New task" placeholder="New task" required />
+      <button type="submit">Add</button>
+    </form>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="active" aria-pressed="false">Active</button>
+      <button type="button" data-filter="completed" aria-pressed="false">Completed</button>
+    </div>
+    <ul id="task-list" aria-label="Tasks"></ul>
+    <script src="./example.js"></script>
+  </body>
+</html>

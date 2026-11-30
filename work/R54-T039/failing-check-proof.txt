@@ -1,0 +1,37 @@
+Deliberately broken copy: example.js throws inside saveState() (a page error).
+--- diff
+49c49
+<   stats.storageWrites++
+---
+>   stats.storageWrites++; window.notDefined()
+---
+$ node <broken-copy>/check.mjs
+FAIL: expect(locator).toHaveText(expected) failed
+
+Locator: getByRole('list', { name: 'Tasks' }).getByRole('listitem')
+Timeout: 5000ms
+- Expected  - 4
++ Received  + 1
+
+- Array [
+-   "Write README",
+-   "Run check",
+- ]
++ Array []
+exit code: 1
+
+=== Second broken copy: an uncaught error AFTER render(). The board still works, so only the page-error rule can catch it.
+--- diff
+130a131
+> window.notDefined() // thrown after render(); behaviour is otherwise intact
+---
+$ node <broken-copy>/check.mjs
+FAIL: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 4
+
+- Array []
++ Array [
++   "pageerror: window.notDefined is not a function",
+exit code: 1

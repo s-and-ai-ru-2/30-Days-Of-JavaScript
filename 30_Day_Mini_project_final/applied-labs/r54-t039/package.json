@@ -1,0 +1,12 @@
+{
+  "name": "r54-t039-task-board-lab",
+  "private": true,
+  "description": "Applied lab R54-T039: task board with versioned localStorage, checked with Playwright.",
+  "type": "module",
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}

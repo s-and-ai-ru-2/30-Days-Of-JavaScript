@@ -57,6 +57,18 @@
 
 🌕 Your journey to greatness completed successfully. You reached high level of greatness. Now, you are much greater than ever before. I knew what it takes to reach to this level and you made to this point. You are a real hero. Now, it is time to celebrate your success with a friend or with a family. I am looking forward to seeing you in an other challenge.
 
+## 🧪 Added activity: task board with state restoration
+
+> This is an added applied lab (R54-T039), not one of the original numbered exercises.
+
+[Applied lab R54-T039](./applied-labs/r54-t039/README.md) is a small browser task board. You can add, complete and filter tasks, and the state is saved in versioned `localStorage`. A Playwright check runs it in a real browser.
+
+- Input: add "Write README" and "Run check", complete "Write README", reload, then filter **Completed** → expected: exactly "Write README" appears
+- Input: corrupt or unknown-version saved data → expected: the board resets with a notice and keeps working
+- Inputs: 1, 10 and 50 tasks → expected: one render and one storage write per interaction, and always 3 event listeners
+
+Check (after `npm ci` and `npx playwright install chromium` in the lab folder): `node 30_Day_Mini_project_final/applied-labs/r54-t039/check.mjs`
+
 ## Testimony
 
 Now it is time to support the author by expressing your thoughts about the Author and 30DaysOfJavaScript challenge. You can leave your testimonial on this [link](https://www.asabeneh.com/testimonials)
