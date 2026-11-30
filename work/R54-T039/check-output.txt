@@ -1,0 +1,15 @@
+$ node 30_Day_Mini_project_final/applied-labs/r54-t039/check.mjs
+PASS contract: add two, complete one, reload, filter completed -> only "Write README"
+PASS corrupt storage: invalid JSON: reset with notice, board usable, saved as version 1
+PASS corrupt storage: unknown version: reset with notice, board usable, saved as version 1
+PASS corrupt storage: bad task shape: reset with notice, board usable, saved as version 1
+PASS input sizes (operation counts, no timing):
+┌─────────┬───────┬───────────┬──────────────┬─────────┬───────────────┬───────────┐
+│ (index) │ tasks │ completed │ interactions │ renders │ storageWrites │ listeners │
+├─────────┼───────┼───────────┼──────────────┼─────────┼───────────────┼───────────┤
+│ 0       │ 1     │ 0         │ 1            │ 1       │ 1             │ 3         │
+│ 1       │ 10    │ 5         │ 15           │ 15      │ 15            │ 3         │
+│ 2       │ 50    │ 25        │ 75           │ 75      │ 75            │ 3         │
+└─────────┴───────┴───────────┴──────────────┴─────────┴───────────────┴───────────┘
+All checks passed.
+exit code: 0
