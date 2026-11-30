@@ -1,0 +1,18 @@
+Deliberately broken copy: sed 's/total >= DISCOUNT_THRESHOLD/total > DISCOUNT_THRESHOLD/' on example.js
+--- diff
+18c18
+<   const eligible = total >= DISCOUNT_THRESHOLD // the decisive condition
+---
+>   const eligible = total > DISCOUNT_THRESHOLD // the decisive condition
+---
+$ node --test <broken-copy>/example.test.mjs
+✖ disabling the logger returns the same result for every fixture (1.229ms)
+✖ boundary: exactly 100 is eligible, 99.99 is not (0.162625ms)
+ℹ pass 3
+ℹ fail 2
+✖ failing tests:
+✖ disabling the logger returns the same result for every fixture (1.229ms)
+  AssertionError [ERR_ASSERTION]: total 100
+✖ boundary: exactly 100 is eligible, 99.99 is not (0.162625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+exit code: 1

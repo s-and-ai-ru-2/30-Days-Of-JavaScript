@@ -1,0 +1,15 @@
+$ node --test 13_Day_Console_object_methods/applied-labs/r54-t040/example.test.mjs
+✔ logger spy receives one structured event (0.89725ms)
+✔ disabling the logger returns the same result for every fixture (0.6115ms)
+✔ no debug output leaks to console when the logger is disabled (0.336542ms)
+✔ boundary: exactly 100 is eligible, 99.99 is not (0.117ms)
+✔ invalid totals are rejected (0.297458ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 161.151625
+exit code: 0

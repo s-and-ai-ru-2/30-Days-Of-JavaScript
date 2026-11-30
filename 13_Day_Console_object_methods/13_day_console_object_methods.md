@@ -335,6 +335,18 @@ The console.clear() cleans the browser console.
 
 🌕 Keep up the good work. Keep pushing, the sky is the limit! You have just completed day 13 challenges and you are 13 steps a head in to your way to greatness. Now do some exercises for your brain and for your muscle.
 
+## 🧪 Added activity: diagnostic separation with an injected logger
+
+> This is an added applied lab (R54-T040), not one of the original numbered exercises.
+
+[Applied lab R54-T040](./applied-labs/r54-t040/README.md) sends debug output through an injected logger. That can be `console`, a test spy, or nothing. Turning the logger off never changes the result. A focused boundary test also catches a one-line mutant of the discount condition.
+
+- Input `checkoutTotal(150, { logger: spy })` → expected `135`, and the spy receives `{ event: 'checkout.discount', total: 150, eligible: true, result: 135 }`
+- Input `checkoutTotal(150)` (logger disabled) → expected `135`, the same result, with nothing logged
+- Input `checkoutTotal(100)` → expected `90` (boundary)
+
+Check: `node --test 13_Day_Console_object_methods/applied-labs/r54-t040/example.test.mjs`
+
 ## Exercises
 
 ### Exercises:Level 1
