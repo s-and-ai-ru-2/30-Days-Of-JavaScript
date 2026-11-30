@@ -1,0 +1,15 @@
+$ node --test 07_Day_Functions/applied-labs/r54-t036/example.test.mjs
+✔ name=Ada, language=en gives "Hello, Ada!" (0.568959ms)
+✔ omitted language uses the default "en" (0.082208ms)
+✔ blank names are rejected with a TypeError (0.373583ms)
+✔ refactor keeps the contract: greet() matches the original version (0.161917ms)
+✔ extracted responsibility: normalizeName validates and trims (0.099833ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 155.077
+exit code: 0

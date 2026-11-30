@@ -508,6 +508,18 @@ It Will be covered in other section.
 
 
 
+## 🧪 Added activity: greeting with a default language
+
+> This is an added applied lab (R54-T036), not one of the original numbered exercises.
+
+[Applied lab R54-T036](./applied-labs/r54-t036/README.md) practises default parameters. It also shows a small refactor: name validation moves out into its own function.
+
+- Input `greet('Ada', 'en')` → expected `'Hello, Ada!'`
+- Input `greet('Ada')` (language omitted, defaults to `'en'`) → expected `'Hello, Ada!'`
+- Input `greet('   ')` (blank name) → expected: throws `TypeError`
+
+Check: `node --test 07_Day_Functions/applied-labs/r54-t036/example.test.mjs`
+
 ## 💻 Exercises
 
 ### Exercises: Level 1
