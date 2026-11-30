@@ -268,6 +268,14 @@ const catsAPI = 'https://api.thecatapi.com/v1/breeds'
 2. Read the countries api and find out the 10 largest countries
 3. Read the countries api and count total number of languages in the world used as officials.
 
+## Added Activity (Applied Lab)
+
+> **Note:** This is an added applied lab activity (not an original numbered exercise).
+
+- [R54-T042: Promise State Transitions (Boundary Lab)](./applied-labs/r54-t042/README.md) — Demonstrates explicit `idle` → `pending` → `ready` / `error` transitions with an injected async loader and local fixtures.
+  - **Boundary conditions:** Blank/whitespace input is rejected at the input boundary (`error` state) before calling the loader; an empty array `[]` reaches `ready` with an explicit empty-state message; rejection reaches `error` and recovers to `ready` via Retry without a live network.
+  - Run automated check with `node 18_Day_Promises/applied-labs/r54-t042/check.mjs`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 17](../17_Day_Web_storages/17_day_web_storages.md) | [Day 19>>](../19_Day_Closures/19_day_closures.md)
