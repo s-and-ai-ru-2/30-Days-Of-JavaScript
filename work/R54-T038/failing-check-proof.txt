@@ -1,0 +1,21 @@
+Deliberately broken copy: sed 's/score < 75/score <= 75/' on example.js
+--- diff
+14c14
+<   } else if (score < 75) {
+---
+>   } else if (score <= 75) {
+---
+$ node --test <broken-copy>/example.test.mjs
+✖ boundaries classify as fail / pass / distinction (1.167083ms)
+✖ error state, then recovery on the next valid input with the same grader (0.915542ms)
+✖ grader can fail and recover repeatedly (0.197375ms)
+ℹ pass 2
+ℹ fail 3
+✖ failing tests:
+✖ boundaries classify as fail / pass / distinction (1.167083ms)
+  AssertionError [ERR_ASSERTION]: score 75
+✖ error state, then recovery on the next valid input with the same grader (0.915542ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+✖ grader can fail and recover repeatedly (0.197375ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+exit code: 1

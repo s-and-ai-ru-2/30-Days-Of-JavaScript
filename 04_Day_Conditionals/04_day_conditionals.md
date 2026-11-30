@@ -276,6 +276,17 @@ isRaining
 
 🌕  You are extraordinary and you have a remarkable potential. You have just completed day 4 challenges and you are four steps ahead to your way to greatness. Now do some exercises for your brain and  muscle.  
 
+## 🧪 Added activity: score classification with failure and recovery
+
+> This is an added applied lab (R54-T038), not one of the original numbered exercises.
+
+[Applied lab R54-T038](./applied-labs/r54-t038/README.md) uses an `if / else if / else` chain to classify scores. It also shows a grader recovering from a bad input without being restarted.
+
+- Input `39` → expected `'fail'`; `40` → `'pass'`; `74` → `'pass'`; `75` → `'distinction'`
+- Input outside 0..100 (for example `101`) → expected: rejected; the next valid input (for example `75`) then succeeds on the same grader
+
+Check: `node --test 04_Day_Conditionals/applied-labs/r54-t038/example.test.mjs`
+
 ## 💻 Exercises
 
 ### Exercises: Level 1

@@ -1,0 +1,15 @@
+$ node --test 04_Day_Conditionals/applied-labs/r54-t038/example.test.mjs
+✔ boundaries classify as fail / pass / distinction (0.550125ms)
+✔ scores outside 0..100 or non-numbers are rejected (0.69125ms)
+✔ grader starts in the empty state (0.156833ms)
+✔ error state, then recovery on the next valid input with the same grader (0.60425ms)
+✔ grader can fail and recover repeatedly (0.1575ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.110667
+exit code: 0
