@@ -1,0 +1,6 @@
+  ok  empty query returns all three fixture countries
+  ok  query "ia" (and "IA") returns India only with count 1
+  ok  two isolated runs agree completely
+  ok  no console or page errors
+
+4/4 passed

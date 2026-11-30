@@ -34,6 +34,12 @@
 
 ![Bar Graph](./../images/projects/dom_min_project_bar_graph_day_5.1.png)
 
+## Added Activity (Applied Lab)
+
+> **Note:** This is an added applied lab activity (not an original numbered exercise).
+
+- [R54-T044: World-Data Filtering (Deterministic Fixture Lab)](./applied-labs/r54-t044/README.md) — Filters a repeatable local fixture (`India`, `Iceland`, `Japan`) with injected storage: query `"ia"` returns `India` (`1`), empty query returns all three (`3`). Run automated check with `node 25_Day_World_countries_data_visualization_1/applied-labs/r54-t044/check.mjs`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 24](../24_Day_Project_soloar_system/24_day_project_soloar_system.md) | [Day 26 >>](../26_Day_World_countries_data_visualization_2/26_day_world_countries_data_visualization_2.md)
