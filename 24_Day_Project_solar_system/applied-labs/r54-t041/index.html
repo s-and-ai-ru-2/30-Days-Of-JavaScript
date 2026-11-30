@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>R54-T041 · Celsius to Fahrenheit Converter</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 2rem auto; padding: 0 1rem; }
+    label { display: block; margin-bottom: 0.25rem; font-weight: 600; }
+    input { padding: 0.4rem 0.6rem; font-size: 1rem; }
+    button { padding: 0.45rem 0.9rem; font-size: 1rem; cursor: pointer; }
+    .error { color: #b91c1c; margin-top: 0.5rem; }
+    .output { margin-top: 0.75rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Planetary Temperature Converter</h1>
+  <form id="temp-form" novalidate>
+    <label for="celsius">Temperature in Celsius (°C)</label>
+    <input id="celsius" name="celsius" type="text" inputmode="decimal" aria-describedby="error" />
+    <button type="submit">Convert</button>
+  </form>
+  <p id="error" class="error" role="alert" hidden></p>
+  <p id="output" class="output" aria-live="polite" hidden></p>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>
