@@ -435,6 +435,14 @@ const countries = ['Finland', 'Sweden', 'Norway']
   ]
 ```
 
+## Added Activity (Applied Lab R54-T050)
+
+> **Note:** This is an added applied lab activity, not one of the original numbered exercises.
+
+- [Applied Lab R54-T050: Set and Map Tag Grouping](./applied-labs/r54-t050/README.md) — Normalizes tag casing, groups tag counts in a `Map`, tracks unique tags in a `Set`, and compares results against an independent expected-result table and simpler reference implementation.
+  - **Input:** `['JS', 'js', 'Python']` → **Expected:** counts `{ js: 2, python: 1 }`, unique tags `['js', 'python']` (`2` unique tags).
+  - **Check:** `node --test 10_Day_Sets_and_Maps/applied-labs/r54-t050/example.test.mjs`
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 9](../09_Day_Higher_order_functions/09_day_higher_order_functions.md) | [Day 11 >>](../11_Day_Destructuring_and_spreading/11_day_destructuring_and_spreading.md)

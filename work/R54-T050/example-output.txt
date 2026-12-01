@@ -1,0 +1,4 @@
+counts: { js: 2, python: 1 }
+uniqueTags: [ 'js', 'python' ] uniqueCount: 2
+Map entries: [ [ 'js', 2 ], [ 'python', 1 ] ]
+Set values: [ 'js', 'python' ]

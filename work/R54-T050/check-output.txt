@@ -1,0 +1,13 @@
+✔ [JS, js, Python] gives counts js:2, python:1 and two unique tags (0.492458ms)
+✔ matches independent expected-result table for every fixture (0.33ms)
+✔ Map/Set implementation agrees with independent simpler reference implementation (0.143917ms)
+✔ rejects non-array input with TypeError (0.137791ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 80.677084
+EXIT_CODE=0

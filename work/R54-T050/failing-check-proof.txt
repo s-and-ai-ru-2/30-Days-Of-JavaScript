@@ -1,0 +1,93 @@
+Command: node --test <broken-copy>/example.test.mjs
+Exit code: 1
+
+✖ [JS, js, Python] gives counts js:2, python:1 and two unique tags (0.56625ms)
+✖ matches independent expected-result table for every fixture (0.65575ms)
+✖ Map/Set implementation agrees with independent simpler reference implementation (0.154708ms)
+✔ rejects non-array input with TypeError (0.16675ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 1
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84.102
+
+✖ failing tests:
+
+test at ../../../../private/var/folders/y8/wgv2hqdn4pqbgbkkf170b9w00000gn/T/tmpzjsj_79k/example.test.mjs:12:1
+✖ [JS, js, Python] gives counts js:2, python:1 and two unique tags (0.56625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 2
+  
+      at TestContext.<anonymous> (file:///private/var/folders/y8/wgv2hqdn4pqbgbkkf170b9w00000gn/T/tmpzjsj_79k/example.test.mjs:16:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 2,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/y8/wgv2hqdn4pqbgbkkf170b9w00000gn/T/tmpzjsj_79k/example.test.mjs:23:1
+✖ matches independent expected-result table for every fixture (0.65575ms)
+  AssertionError [ERR_ASSERTION]: contract fixture [JS, js, Python]: counts
+  + actual - expected
+  
+    {
+  +   JS: 1,
+  +   Python: 1,
+  +   js: 1
+  -   js: 2,
+  -   python: 1
+    }
+  
+      at TestContext.<anonymous> (file:///private/var/folders/y8/wgv2hqdn4pqbgbkkf170b9w00000gn/T/tmpzjsj_79k/example.test.mjs:26:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: { JS: 1, js: 1, Python: 1 },
+    expected: { js: 2, python: 1 },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/y8/wgv2hqdn4pqbgbkkf170b9w00000gn/T/tmpzjsj_79k/example.test.mjs:32:1
+✖ Map/Set implementation agrees with independent simpler reference implementation (0.154708ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+  +   JS: 1,
+  +   Python: 1,
+  +   js: 1
+  -   js: 2,
+  -   python: 1
+    }
+  
+      at TestContext.<anonymous> (file:///private/var/folders/y8/wgv2hqdn4pqbgbkkf170b9w00000gn/T/tmpzjsj_79k/example.test.mjs:43:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { JS: 1, js: 1, Python: 1 },
+    expected: { js: 2, python: 1 },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
