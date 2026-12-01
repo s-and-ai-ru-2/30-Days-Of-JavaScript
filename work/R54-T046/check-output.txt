@@ -1,0 +1,14 @@
+✔ string/number/Boolean/null records round-trip faithfully (1.0095ms)
+✔ unsupported BigInt is rejected with documented JsonSchemaError (0.168958ms)
+✔ non-preservable JSON values are documented and rejected on round trip (0.126125ms)
+✔ extracted validateRecordSchema works standalone without altering schema (0.056583ms)
+✔ refactor characterization: roundTripRecord matches roundTripRecordOriginal on all fixtures (0.200041ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 79.615709
+EXIT_CODE=0

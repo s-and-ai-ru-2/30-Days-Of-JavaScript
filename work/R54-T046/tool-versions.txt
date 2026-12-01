@@ -1,0 +1,4 @@
+node: v26.13.1
+npm: 11.20.0
+git: git version 2.55.0
+base_commit: b143737586aa17d7afc2e31d0b257c40512913d7

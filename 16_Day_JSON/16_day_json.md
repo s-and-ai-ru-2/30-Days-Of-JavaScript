@@ -593,6 +593,15 @@ const txt = `{
 1. Parse the *txt* JSON to object.
 2. Find the user who has many skills from the variable stored in *txt*.
 
+## Added Activity (Applied Lab R54-T046)
+
+> **Note:** This is an added applied lab activity, not one of the original numbered exercises.
+
+- [Applied Lab R54-T046: JSON Round Trip & Schema Validation](./applied-labs/r54-t046/README.md) — Serializes records with explicit schema validation (`validateRecordSchema` extracted from `roundTripRecordOriginal`) and documents values JSON cannot preserve (`BigInt`, `undefined`, `NaN`/`Infinity`, `Symbol`, `Function`, `Date`/`Map`/`Set`).
+  - **Valid input:** `{ id: 'item-1', count: 0, active: false, note: null }` → **Expected:** round-trips to an identical record.
+  - **Invalid input:** `{ id: 'item-bigint', count: 42n, active: true, note: null }` → **Expected:** throws `JsonSchemaError` (`UNSUPPORTED_BIGINT`).
+  - **Check:** `node --test 16_Day_JSON/applied-labs/r54-t046/example.test.mjs`
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 15](../15_Day_Classes/15_day_classes.md) | [Day 17 >>](../17_Day_Web_storages/17_day_web_storages.md)

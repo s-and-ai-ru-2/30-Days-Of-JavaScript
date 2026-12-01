@@ -1,0 +1,3 @@
+Valid round-trip: {"id":"rec-01","count":3,"active":true,"note":null}
+Rejected BigInt -> JsonSchemaError [UNSUPPORTED_BIGINT]: Field "count" has unsupported BigInt value; JSON cannot serialize BigInt
+Documented non-preservable JSON types: BigInt, undefined, NaN / Infinity / -Infinity, Symbol / Function, Date / Map / Set
