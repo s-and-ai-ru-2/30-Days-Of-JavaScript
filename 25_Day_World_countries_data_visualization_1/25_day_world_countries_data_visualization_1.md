@@ -34,6 +34,15 @@
 
 ![Bar Graph](./../images/projects/dom_min_project_bar_graph_day_5.1.png)
 
+## Added Activity (Applied Lab R54-T047)
+
+> **Note:** This is an added applied lab activity, not one of the original numbered exercises.
+
+- [Applied Lab R54-T047: World-Data Filtering](./applied-labs/r54-t047/README.md) — Filters a local fixture (`India`, `Iceland`, `Japan`) by case-insensitive name, displays the matching count, and renders a worked state trace from input through intermediate normalization/evaluation to output.
+  - **Input `"ia"`** → normalized `"ia"` → `"india".includes("ia")` (`true`), `"iceland"` (`false`), `"japan"` (`false`) → **Expected:** `India` only (`1 of 3 countries`).
+  - **Input `""` (empty)** → **Expected:** all three countries (`3 of 3 countries`).
+  - **Check:** `node 25_Day_World_countries_data_visualization_1/applied-labs/r54-t047/check.mjs`
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 24](../24_Day_Project_soloar_system/24_day_project_soloar_system.md) | [Day 26 >>](../26_Day_World_countries_data_visualization_2/26_day_world_countries_data_visualization_2.md)

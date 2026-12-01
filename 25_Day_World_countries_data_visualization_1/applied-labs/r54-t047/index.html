@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R54-T047: World Data Filtering</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 720px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      .controls {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+      input[type='search'] {
+        flex: 1;
+        padding: 0.5rem 0.75rem;
+        font-size: 1rem;
+      }
+      button {
+        padding: 0.5rem 0.9rem;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+      #match-count {
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+      }
+      pre {
+        background: #f4f4f6;
+        padding: 0.75rem;
+        border-radius: 6px;
+        overflow-x: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="app">
+      <h1>World Data Filtering (Local Fixture)</h1>
+      <div class="controls">
+        <label for="query" class="sr-only">Filter countries by name</label>
+        <input id="query" type="search" placeholder="Filter countries (e.g. ia)" />
+        <button id="clear-btn" type="button">Clear</button>
+      </div>
+      <p id="match-count" aria-live="polite"></p>
+      <ul id="country-list"></ul>
+      <section aria-labelledby="trace-heading">
+        <h2 id="trace-heading">Worked State Trace</h2>
+        <pre id="trace-panel"></pre>
+      </section>
+    </main>
+    <script type="module" src="./example.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+Command: node <broken-copy>/check.mjs
+Exit code: 1
+
+PASS: empty query returns all three fixture countries
+PASS: clearing query restores all three countries
+PASS: zero console or page errors during session
+
+Summary: 3 passed, 3 failed
+
+FAIL: query "ia" filters to India only and updates trace
+  expect(locator).toHaveText(expected) failed
+
+Locator:  locator('#match-count')
+Expected: "1 of 3 countries"
+Received: "3 of 3 countries"
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveText" locator('#match-count') with timeout 5000ms
+  - waiting for locator('#match-count')
+    14 × locator resolved to <p id="match-count" aria-live="polite">3 of 3 countries</p>
+       - unexpected value "3 of 3 countries"
+
+FAIL: case-insensitive query "IA" returns India only
+  expect(locator).toHaveText(expected) failed
+
+Locator:  locator('#match-count')
+Expected: "1 of 3 countries"
+Received: "3 of 3 countries"
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveText" locator('#match-count') with timeout 5000ms
+  - waiting for locator('#match-count')
+    14 × locator resolved to <p id="match-count" aria-live="polite">3 of 3 countries</p>
+       - unexpected value "3 of 3 countries"
+
+FAIL: unmatched query shows 0 of 3 and empty state
+  expect(locator).toHaveText(expected) failed
+
+Locator:  locator('#match-count')
+Expected: "0 of 3 countries"
+Received: "3 of 3 countries"
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveText" locator('#match-count') with timeout 5000ms
+  - waiting for locator('#match-count')
+    14 × locator resolved to <p id="match-count" aria-live="polite">3 of 3 countries</p>
+       - unexpected value "3 of 3 countries"
+

@@ -1,0 +1,9 @@
+PASS: empty query returns all three fixture countries
+PASS: query "ia" filters to India only and updates trace
+PASS: case-insensitive query "IA" returns India only
+PASS: unmatched query shows 0 of 3 and empty state
+PASS: clearing query restores all three countries
+PASS: zero console or page errors during session
+
+Summary: 6 passed, 0 failed
+EXIT_CODE=0
