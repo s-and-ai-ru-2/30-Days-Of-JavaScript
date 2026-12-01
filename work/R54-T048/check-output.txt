@@ -1,0 +1,8 @@
+PASS: A=3, B=1, C=2 renders relative bar sizes and matching accessible table
+  Scale metrics (no speed threshold): size3=(renders=1, ops=3), size6=(renders=2, totalBarOps=9), size12=(renders=3, totalBarOps=21), listeners=1
+PASS: three bounded input sizes (3, 6, 12) render accurately and report operation counts
+PASS: repeated interactions keep listener count constant and restore A=3,B=1,C=2
+PASS: zero console or page errors during session
+
+Summary: 4 passed, 0 failed
+EXIT_CODE=0

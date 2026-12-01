@@ -32,6 +32,14 @@
 
 ![Motivation](./../images/projects/dom_mini_project_countries_day_6.1.gif)
 
+## Added Activity (Applied Lab R54-T048)
+
+> **Note:** This is an added applied lab activity, not one of the original numbered exercises.
+
+- [Applied Lab R54-T048: Rendered Frequency Chart](./applied-labs/r54-t048/README.md) — Renders a frequency bar chart with readable labels, an accessible `<table>` text alternative, and operation/render/listener counts across bounded input sizes (`3`, `6`, and `12` entries).
+  - **Input:** `A=3, B=1, C=2` → **Expected:** proportional bar widths (`100%`, `33.33%`, `66.67%`) and matching table rows.
+  - **Check:** `node 26_Day_World_countries_data_visualization_2/applied-labs/r54-t048/check.mjs`
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 25](../25_Day_World_countries_data_visualization_1/25_day_world_countries_data_visualization_1.md) | [Day 27 >>](../27_Day_Mini_project_portfolio/27_day_mini_project_portfolio.md)

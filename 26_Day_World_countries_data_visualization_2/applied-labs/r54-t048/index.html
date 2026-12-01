@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R54-T048: Rendered Frequency Chart</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 760px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      .controls {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+      button {
+        padding: 0.45rem 0.85rem;
+        cursor: pointer;
+      }
+      .bar-row {
+        display: grid;
+        grid-template-columns: 80px 1fr 110px;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 0.5rem;
+      }
+      .bar-track {
+        background: #e5e7eb;
+        height: 22px;
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      .bar-fill {
+        background: #2563eb;
+        height: 100%;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1.25rem;
+      }
+      th,
+      td {
+        border: 1px solid #d1d5db;
+        padding: 0.45rem 0.65rem;
+        text-align: left;
+      }
+      #metrics {
+        margin-top: 1rem;
+        padding: 0.6rem;
+        background: #f4f4f6;
+        border-radius: 6px;
+        font-family: monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="app">
+      <h1>Frequency Bar Chart &amp; Accessible Table</h1>
+      <div id="scale-controls" class="controls" role="group" aria-label="Bounded input sizes">
+        <button id="scale-small" type="button" data-scale="small">Size 3 (A=3, B=1, C=2)</button>
+        <button id="scale-medium" type="button" data-scale="medium">Size 6</button>
+        <button id="scale-large" type="button" data-scale="large">Size 12</button>
+      </div>
+
+      <section aria-labelledby="chart-heading">
+        <h2 id="chart-heading">Visual Bar Chart</h2>
+        <div id="chart" role="img" aria-label="Frequency bar chart"></div>
+      </section>
+
+      <section aria-labelledby="table-heading">
+        <h2 id="table-heading">Text Alternative Table</h2>
+        <table id="freq-table">
+          <caption>Frequency counts and relative bar sizes</caption>
+          <thead>
+            <tr>
+              <th scope="col">Label</th>
+              <th scope="col">Count</th>
+              <th scope="col">Relative Size</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <p id="metrics" aria-live="polite"></p>
+    </main>
+    <script type="module" src="./example.js"></script>
+  </body>
+</html>
