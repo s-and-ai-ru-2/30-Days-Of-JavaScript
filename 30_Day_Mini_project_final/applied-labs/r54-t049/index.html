@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R54-T049: Capstone Task Board</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 680px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      form {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+      input[type='text'] {
+        flex: 1;
+        padding: 0.45rem 0.7rem;
+      }
+      button {
+        padding: 0.45rem 0.85rem;
+        cursor: pointer;
+      }
+      button[aria-pressed='true'] {
+        font-weight: 700;
+        outline: 2px solid #2563eb;
+      }
+      .filters {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 0.75rem;
+      }
+      #storage-notice {
+        background: #fef3c7;
+        border: 1px solid #f59e0b;
+        padding: 0.5rem 0.75rem;
+        border-radius: 6px;
+        margin-bottom: 0.75rem;
+      }
+      .task-item {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.35rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="app">
+      <h1>Capstone Task Board (Versioned Storage)</h1>
+      <p id="storage-notice" role="status" hidden></p>
+
+      <form id="add-form">
+        <label for="task-input" class="sr-only">New task</label>
+        <input id="task-input" type="text" placeholder="Add a task..." />
+        <button id="add-btn" type="submit">Add</button>
+      </form>
+
+      <div id="filter-controls" class="filters" role="group" aria-label="Task filters">
+        <button id="filter-all" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button id="filter-active" type="button" data-filter="active" aria-pressed="false">Active</button>
+        <button id="filter-completed" type="button" data-filter="completed" aria-pressed="false">Completed</button>
+      </div>
+
+      <p id="task-count" aria-live="polite"></p>
+      <ul id="task-list"></ul>
+    </main>
+    <script type="module" src="./example.js"></script>
+  </body>
+</html>

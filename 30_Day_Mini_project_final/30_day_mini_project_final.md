@@ -55,6 +55,15 @@
 
 ### Exercise: Level 3
 
+## Added Activity (Applied Lab R54-T049)
+
+> **Note:** This is an added applied lab activity, not one of the original numbered exercises.
+
+- [Applied Lab R54-T049: Capstone Task Board & State Restoration](./applied-labs/r54-t049/README.md) — Task board with add/complete/filter actions, versioned `localStorage` (`version: 1`), corrupt-storage recovery, and a focused regression check verified against a one-line mutant.
+  - **Input:** Add two tasks, complete one, reload, click **Completed** → **Expected:** exactly the completed task appears (`Showing 1 of 2 tasks`).
+  - **Corrupt storage input:** Invalid JSON or `version: 99` → **Expected:** resets safely with `#storage-notice`.
+  - **Check:** `node 30_Day_Mini_project_final/applied-labs/r54-t049/check.mjs`
+
 🌕 Your journey to greatness completed successfully. You reached high level of greatness. Now, you are much greater than ever before. I knew what it takes to reach to this level and you made to this point. You are a real hero. Now, it is time to celebrate your success with a friend or with a family. I am looking forward to seeing you in an other challenge.
 
 ## Testimony

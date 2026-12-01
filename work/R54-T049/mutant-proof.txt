@@ -1,0 +1,21 @@
+Mutant diff: task.completed === true -> task.completed === false
+Command: node <mutated-copy>/check.mjs
+Exit code: 1
+
+PASS: active filter excludes completed task and shows remaining incomplete task
+PASS: corrupt JSON in localStorage resets safely with notice and continues working
+PASS: unsupported storage schema version resets safely with notice
+PASS: zero console or page errors during session
+
+Summary: 4 passed, 1 failed
+
+FAIL: add two tasks, complete one, reload, and filter completed shows exactly that task
+  expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 1
+
+  Array [
+-   "Write regression test",
++   "Document localStorage schema",
+  ]

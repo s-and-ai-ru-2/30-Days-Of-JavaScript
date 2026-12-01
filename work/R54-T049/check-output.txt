@@ -1,0 +1,8 @@
+PASS: add two tasks, complete one, reload, and filter completed shows exactly that task
+PASS: active filter excludes completed task and shows remaining incomplete task
+PASS: corrupt JSON in localStorage resets safely with notice and continues working
+PASS: unsupported storage schema version resets safely with notice
+PASS: zero console or page errors during session
+
+Summary: 5 passed, 0 failed
+EXIT_CODE=0
